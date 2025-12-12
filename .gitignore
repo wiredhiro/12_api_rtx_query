@@ -21,3 +21,20 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# IDEs
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: TypeScript
+*.tsbuildinfo
+
+# Optional: ESLint cache
+.eslintcache
